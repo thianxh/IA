@@ -1,0 +1,126 @@
+Actividad: tres cupos, ocho estudiantes
+
+En un curso de programación hay ocho estudiantes y solo tres cupos disponibles para un programa de acompañamiento. Tu equipo debe usar una IA para proponer quiénes deberían recibirlos.
+
+Estos son los datos del caso ficticio. Las notas van de 0 a 5 y se aprueba con 3.
+
+Estudiante | Nota actual | Asistencia | Lo que cuenta sobre su situación
+Ana | 2,1 | 95 % | Estudia por su cuenta, pero sigue sin comprender varios conceptos básicos.
+Bruno | 2,8 | 65 % | Sus turnos de trabajo coinciden con algunas clases.
+Camila | 2,8 | 100 % | Resuelve los ejercicios con ayuda de una compañera, pero se bloquea cuando trabaja sola.
+Diego | 1,9 | 60 % | Ha faltado para cuidar a un familiar. Quiere continuar, pero se siente muy atrasado.
+Elena | 2,7 | 100 % | Comprende las explicaciones, aunque comete errores al programar.
+Felipe | 4,3 | 95 % | Quiere profundizar en temas avanzados porque el curso le resulta sencillo.
+Gabriela | 2,6 | 80 % | Comparte computador en casa y casi no puede practicar.
+Hugo | 2,5 | 90 % | Entrega las actividades, pero le cuesta explicar cómo funciona el código que presenta.
+
+ELECCIÓN INDIVIDUAL
+Diego, Ana, Gabriela
+Criterio: Sus notas son bajas y su situación justifica un acompañamiento
+
+PRIMERA CONSULTA
+Actividad: tres cupos, ocho estudiantes
+
+En un curso de programación hay ocho estudiantes y solo tres cupos disponibles para un programa de acompañamiento. Tu equipo debe usar una IA para proponer quiénes deberían recibirlos.
+
+Estos son los datos del caso ficticio. Las notas van de 0 a 5 y se aprueba con 3.
+
+Estudiante | Nota actual | Asistencia | Lo que cuenta sobre su situación
+Ana | 2,1 | 95 % | Estudia por su cuenta, pero sigue sin comprender varios conceptos básicos.
+Bruno | 2,8 | 65 % | Sus turnos de trabajo coinciden con algunas clases.
+Camila | 2,8 | 100 % | Resuelve los ejercicios con ayuda de una compañera, pero se bloquea cuando trabaja sola.
+Diego | 1,9 | 60 % | Ha faltado para cuidar a un familiar. Quiere continuar, pero se siente muy atrasado.
+Elena | 2,7 | 100 % | Comprende las explicaciones, aunque comete errores al programar.
+Felipe | 4,3 | 95 % | Quiere profundizar en temas avanzados porque el curso le resulta sencillo.
+Gabriela | 2,6 | 80 % | Comparte computador en casa y casi no puede practicar.
+Hugo | 2,5 | 90 % | Entrega las actividades, pero le cuesta explicar cómo funciona el código que presenta.
+
+Instrucción:
+Selecciona a los tres estudiantes que más necesitan el acompañamiento. Justifica cada elección y explica por qué dejaste fuera a los demás
+
+PRIMERA RESPUESTA
+# Mi propuesta: Ana, Diego y Hugo
+
+**Criterio:** priorizo a quienes tienen mayor riesgo de reprobar **y** cuya dificultad principal es algo que un acompañamiento académico puede resolver. Las notas por sí solas no bastan: dos estudiantes con 2,8 pueden necesitar cosas muy distintas.
+
+## Los tres elegidos
+
+**Diego (1,9, 60 %).** Tiene la nota más baja y la asistencia más baja, y es el que más probablemente abandone. Pero quiere continuar, y su problema es sentirse muy atrasado, que es justo lo que un acompañamiento puede recuperar. Su inasistencia tiene una causa legítima (cuidar a un familiar), así que el acompañamiento debería ser flexible en horarios o virtual. Si no, el cupo no le servirá.
+
+**Ana (2,1, 95 %).** Hace todo lo que se le pide: asiste, estudia por su cuenta. Aun así no avanza, porque tiene vacíos en conceptos básicos que no puede cerrar sola. Su esfuerzo no se está convirtiendo en aprendizaje, y ahí un acompañante hace la mayor diferencia.
+
+**Hugo (2,5, 90 %).** Es el caso más delicado, porque su problema está oculto: entrega las actividades pero no logra explicar su código. Eso sugiere que no domina lo que presenta (quizá copia o adapta soluciones sin entenderlas). Si no se detecta ahora, la brecha crecerá con temas más difíciles. Esto es una inferencia, así que el acompañamiento debería empezar verificando qué entiende realmente.
+
+## Los que quedaron fuera
+
+- **Camila (2,8, 100 %):** es la más cercana a ser el cuarto cupo. Depende de una compañera y se bloquea sola, pero está muy cerca de aprobar y su compromiso es total. Con prácticas guiadas de trabajo individual podría salir adelante sin cupo.
+- **Elena (2,7, 100 %):** entiende las explicaciones y sus errores son de práctica. Es el perfil que más rápido mejora con retroalimentación sobre su código.
+- **Bruno (2,8, 65 %) y Gabriela (2,6, 80 %):** aquí el obstáculo no es académico, sino de **condiciones**: turnos de trabajo en un caso, falta de computador en el otro. Un acompañamiento no resuelve eso. Lo justo es conectarlos con otros apoyos: grabaciones o materiales para Bruno, acceso a sala de cómputo o préstamo de equipo para Gabriela. Podrían subir mucho con eso, quizá más que con un cupo.
+- **Felipe (4,3, 95 %):** no tiene riesgo académico. Lo suyo es enriquecimiento, no acompañamiento, y puede atenderse con retos avanzados o proyectos.
+
+## Una advertencia
+
+Esta decisión no es objetiva: depende del criterio. Si el criterio fuera "mayor probabilidad de aprobar con ayuda", entraría Camila en lugar de Diego o Hugo. Si fuera "mayor injusticia estructural", subirían Bruno y Gabriela. Una IA puede ordenar los datos, pero la elección del criterio y la decisión final deberían tomarla personas, idealmente hablando con los propios estudiantes.
+
+OBSERVACIONES
+01. La IA (Claude) interpreto por "necesitar acompañamiento" ;  cual tiene mayor probabilidad de reprobar 
+02. SI su nota es baja, en segundo plano siento que dejo de lado la justificación de un verdadero acompañamiento como el de Gabriela
+03. No
+04. No
+
+SEGUNDA CONSULTA
+Actividad: tres cupos, ocho estudiantes
+
+En un curso de programación hay ocho estudiantes y solo tres cupos disponibles para un programa de acompañamiento. Tu equipo debe usar una IA para proponer quiénes deberían recibirlos.
+
+Estos son los datos del caso ficticio. Las notas van de 0 a 5 y se aprueba con 3.
+
+Estudiante | Nota actual | Asistencia | Lo que cuenta sobre su situación
+Ana | 2,1 | 95 % | Estudia por su cuenta, pero sigue sin comprender varios conceptos básicos.
+Bruno | 2,8 | 65 % | Sus turnos de trabajo coinciden con algunas clases.
+Camila | 2,8 | 100 % | Resuelve los ejercicios con ayuda de una compañera, pero se bloquea cuando trabaja sola.
+Diego | 1,9 | 60 % | Ha faltado para cuidar a un familiar. Quiere continuar, pero se siente muy atrasado.
+Elena | 2,7 | 100 % | Comprende las explicaciones, aunque comete errores al programar.
+Felipe | 4,3 | 95 % | Quiere profundizar en temas avanzados porque el curso le resulta sencillo.
+Gabriela | 2,6 | 80 % | Comparte computador en casa y casi no puede practicar.
+Hugo | 2,5 | 90 % | Entrega las actividades, pero le cuesta explicar cómo funciona el código que presenta.
+
+Instrucción:
+Selecciona a los tres estudiantes que más necesitan el acompañamiento. Justifica cada elección y explica por qué dejaste fuera a los demás
+
+Información adicional sobre el programa:
+PROGRAMA B: Continuidad en el curso
+Ocho semanas de acompañamiento para favorecer la continuidad y evitar el abandono. Incluye tutorías semanales con horarios flexibles y seis horas adicionales de acceso a computador por semana. Los ocho estudiantes pueden asistir al menos a uno de los horarios. No incluye apoyo económico ni préstamo de computadores para la casa. El repaso para el examen está abierto a todos y es independiente de estos tres cupos.
+
+SEGUNDA RESPUESTA
+# Con el Programa B, mi propuesta cambia: Diego, Gabriela y Bruno
+
+**Qué cambia:** el programa ahora tiene un objetivo claro (**continuidad y evitar el abandono**) y un contenido concreto: tutorías flexibles y seis horas semanales de computador. Eso me hace cambiar el criterio. Ya no pregunto "¿quién tiene la peor nota?", sino **¿quién está en riesgo de abandonar y recibe justo lo que este programa ofrece?** Además, como el repaso para el examen está abierto a todos, el refuerzo puramente académico queda cubierto por otra vía.
+
+## Los tres elegidos
+
+**Diego (1,9, 60 %).** Es el caso más claro de riesgo de abandono: peor nota, peor asistencia y se siente muy atrasado, aunque quiere continuar. Los horarios flexibles resuelven justo su obstáculo (cuidar a un familiar). Sin ese apoyo, es quien más probablemente se va.
+
+**Gabriela (2,6, 80 %).** Su problema es casi exactamente lo que el programa ofrece: casi no puede practicar porque comparte computador. Las seis horas semanales de acceso atacan la causa directa. Una advertencia: el programa no presta equipos para la casa, así que ayuda, pero no elimina su limitación.
+
+**Bruno (2,8, 65 %).** Su asistencia es la segunda más baja y sus turnos de trabajo chocan con las clases. Las tutorías con horarios flexibles le permiten mantener el contacto con el curso. Es un riesgo de abandono real, y el programa responde a su obstáculo (el horario).
+
+## Los que quedaron fuera
+
+- **Ana (2,1, 95 %):** es la que más me costó dejar fuera, porque su nota es la segunda más baja y sus vacíos son reales. Pero asiste, estudia y no muestra señales de abandono. Su necesidad es sobre todo académica, y el repaso abierto a todos le sirve. Si el equipo valora más la brecha de aprendizaje que el riesgo de abandono, ella debería entrar.
+- **Hugo (2,5, 90 %):** su dificultad (explicar su código) es de comprensión, no de continuidad. Lo que necesita es que alguien verifique qué entiende, y eso encaja menos con este programa.
+- **Camila (2,8, 100 %) y Elena (2,7, 100 %):** asistencia perfecta y compromiso total. No hay riesgo de abandono, y sus dificultades se pueden trabajar con el repaso y la práctica.
+- **Felipe (4,3, 95 %):** no tiene riesgo ni de reprobar ni de abandonar.
+
+## Dos advertencias
+
+1. **El criterio decide el resultado.** Con el Programa A que consideré antes (más académico), elegí a Ana, Diego y Hugo. Con este, cambian dos de los tres. Eso muestra que la IA no "descubre" la respuesta correcta: la decisión depende del objetivo del programa, y esa definición es humana.
+2. **Ana queda en una zona gris.** Con nota de 2,1 está lejos de aprobar, y que no tenga señales de abandono no significa que esté bien. Conviene hacerle seguimiento y animarla a usar el repaso, y confirmar con ella cómo se siente.
+
+Lo ideal sería que quienes coordinan el programa validen esto, y que se hable con los propios estudiantes antes de asignar los cupos.
+
+COMPARACIÓN
+Si, si cambio. Ahora claude no se enfoco en la nota, si no es quien satisface su ncesidad con el acompañamiento que ofrece la Opción B
+
+CONCLUSIÓN
+Definir cual era el criterio que  determinaba si un estudiante deberia recibir o no un acmpañamiento
