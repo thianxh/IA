@@ -14,6 +14,10 @@ Protótipo de interfaz web en un solo archivo (`index.html`) para **Sonic**, un 
 - **Idioma y tema:** Configurado en español de Colombia (`lang="es-CO"`) con paleta de colores inspirada en la selva (`#153e36`), papel (`#fcfaee`) y oro (`#f5c34c`), usando tipografías del sistema (`system-ui` y `Georgia`).
 - **Diseño adaptable:** Incluye la etiqueta `viewport` y `theme-color` para una visualización correcta tanto en escritorio como en dispositivos móviles.
 
+### Que cambio depsues de la revision  con otro equipo ? 
+
+- **Credibilidad:** Cuando nosotros lo desarrollamos lo hicimos sin tener en cuenta los enlaces, ni las fuentes de dodne podia sacr la infromación y darselas al usuario para que fueran veridicas. 
+
 ---
 
 ## Cómo ejecutar el archivo
