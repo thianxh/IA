@@ -4,7 +4,7 @@
 const by = thianxh
 ```
 
-## Sonic · Conversaciones sobre fauna colombiana
+## Orquidea · Conversaciones sobre fauna colombiana
 
 Protótipo de interfaz web en un solo archivo (`index.html`) para **Sonic**, un asistente conversacional enfocado en la fauna de Colombia. Su diseño demuestra cómo maquetar una experiencia de inteligencia artificial transparente, predecible y preparada para manejar fallos antes de conectar un modelo real.
 
